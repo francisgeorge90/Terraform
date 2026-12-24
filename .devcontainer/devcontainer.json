@@ -1,6 +1,24 @@
 {
-  "image": "mcr.microsoft.com/devcontainers/universal:2",
+  "name": "Terraform & Python",
+  "image": "https://microsoft.com",
   "features": {
-    "ghcr.io/devcontainers/features/terraform:1": {}
+    "ghcr.io/devcontainers/features/terraform:1": {
+      "installTerragrunt": false
+    },
+    "ghcr.io/devcontainers/features/python:1": {}
+  },
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "hashicorp.terraform",
+        "ms-python.python"
+      ],
+      "settings": {
+        "[terraform]": {
+          "editor.defaultFormatter": "hashicorp.terraform",
+          "editor.formatOnSave": true
+        }
+      }
+    }
   }
 }
