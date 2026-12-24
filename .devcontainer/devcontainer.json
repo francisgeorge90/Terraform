@@ -1,7 +1,8 @@
 {
   "name": "Terraform & Python",
-  "image": "https://microsoft.com",
+  "image": "ubuntu:24.04",
   "features": {
+    "ghcr.io/devcontainers/features/common-utils:2": {},
     "ghcr.io/devcontainers/features/terraform:1": {
       "installTerragrunt": false
     },
